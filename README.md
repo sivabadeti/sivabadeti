@@ -7,13 +7,13 @@ I'm a B.Tech Computer Science student specializing in Artificial Intelligence an
 - 🎓 B.Tech CSE (AI/ML) student
 - 💻 Full Stack Developer
 - 🤖 Interested in Machine Learning and Deep Learning
-- 🧠 Solved 280+ problems on LeetCode
+- 🧠 Solved 350+ problems on LeetCode
 - 🌱 Currently learning Deep Learning, FastAPI, and advanced DSA
 
 ## 🛠️ Skills
 
 ### Languages
-Python, JavaScript, SQL
+Python, JavaScript 
 
 ### Frontend
 HTML, CSS, React.js, Tailwind CSS
@@ -22,7 +22,7 @@ HTML, CSS, React.js, Tailwind CSS
 Node.js, Express.js, Flask
 
 ### Database
-MongoDB, SQL
+MongoDB
 
 ### Machine Learning
 NumPy, Pandas, Matplotlib, Scikit-learn
@@ -32,24 +32,37 @@ Git, GitHub, Postman, VS Code
 
 ## 🚀 Featured Projects
 
-### Medical AI Assistant
+### ProjectHub – Developer Project & Collaboration Platform
 
-A healthcare platform that allows patients to upload medical records and X-rays and interact with an AI-powered healthcare assistant.
+A platform designed for developers and students to discover project ideas, search datasets, find teammates, and recruit collaborators based on skills and interests.
 
-**Technologies:** React, Flask, Python, Machine Learning, RAG
+**Technologies:** React, Node.js, MongoDB, Gemini API, Kaggle API, Hugging Face API, Google OAuth
 
-### BotBuddy
+---
 
-A web-based chatbot application built using modern web technologies.
+### MyPulse – AI Healthcare Management System
 
-**Technologies:** React, JavaScript, Node.js
+A full-stack healthcare platform with secure authentication, role-based access, AI-powered medical assistance, chest X-ray analysis, appointment management, and centralized medical record storage.
 
-### Taxi Fare Prediction
+**Technologies:** React, Flask, SQL, Python, Machine Learning
 
-A Machine Learning project for predicting taxi fares using historical trip data.
+---
 
-**Technologies:** Python, Pandas, Scikit-learn
+### FraudLens AI – Intelligent Transaction Risk Analysis
+
+An AI-powered transaction risk analysis platform that uses a Machine Learning model to analyze transactions, detect potential fraud, and assess transaction risk before money transfers.
+
+**Technologies:** React, Node.js, Express.js, Flask, Python, CatBoost, MongoDB, Tailwind CSS
+
+---
+
+### NYC Taxi Fare Prediction
+
+A Machine Learning regression project that predicts taxi fares using historical trip data with data preprocessing, feature engineering, model training, and evaluation.
+
+**Technologies:** Python, Scikit-learn, Pandas, React
 
 ## 📫 Connect With Me
 
 - GitHub: sivabadeti
+- Gmail: sivabadeti2005@gmail.com
